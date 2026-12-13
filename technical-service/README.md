@@ -1,3 +1,101 @@
+Teknik Servis Sistemi (Technical Service System)
+
+İnternet Programcılığı II (MBP281) dönem projesi.
+
+Bir araç servisi için küçük bir web uygulaması. Müşteri aracı bıraktığında servis personeli kayıt açar, teknisyen kaydı adım adım ilerletir (arıza tespiti, onarım, test...), parça ve işçilik ekler. Müşteri de takip koduyla aracının durumunu ve maliyetini görebilir.
+
+PHP, HTML, CSS ve JavaScript ile yapıldı. Veritabanı yok, veriler JSON dosyalarında tutuluyor.
+
+Özellikler
+Servis kayıtları için CRUD: ekleme (new_service.php), listeleme + arama (index.php), düzenleme (edit_service.php), silme (delete_service.php, sadece yönetici)
+Parça kataloğu için CRUD (parts.php, sadece yönetici)
+Hash'li şifre ile giriş: kullanıcı oluşturulurken password_hash(), girişte password_verify(), giriş yapan kullanıcı için PHP oturumu (session), çıkış
+Adım adım süreç: Kayıt Açıldı → Arıza Tespiti → Müşteri Onayı Bekleniyor → Onarımda → Test → Teslime Hazır → Teslim Edildi (kurallar includes/workflow.php dosyasında). Her adımda not yazmak zorunlu; tarih ve yapan kişi geçmişe kaydedilir.
+Parça ve işçilik maliyeti: parça ekleme/çıkarma (stok düşer / geri artar), işçilik = saat x saat ücreti, KDV dahil toplam
+Arama ve filtreleme: seri no, telefon, müşteri adı, takip kodu, durum, tarih aralığı, teknisyen
+Müşteri takip sayfası (track.php): takip kodu + telefonun son 4 hanesi, giriş gerekmez
+Yazdırılabilir servis fişi (print.php): müşteri, araç, parça, işçilik, toplam ve imza alanları olan iş emri
+Yönetici özeti: açık kayıtlar, bu ay teslim edilen araçlar ve bu ayın geliri
+Sıralama ve sayfalama (sayfa başına 10 kayıt), her kayıt için serviste geçen gün sayısı
+Koyu / açık tema
+Roller: yönetici, teknisyen, servis personeli. Sayfalar ve tüm form işlemleri sunucu tarafında kontrol edilir.
+Nasıl çalıştırılır (XAMPP)
+technical-service klasörünü C:\xampp\htdocs\ içine kopyalayın
+XAMPP Control Panel'den Apache'yi başlatın
+http://localhost/technical-service/ adresini açın
+
+Apache başka bir portta çalışıyorsa (örneğin 8080) http://localhost:8080/technical-service/ adresini kullanın.
+
+XAMPP olmadan PHP'nin dahili sunucusuyla da çalıştırılabilir (PHP 8 gerekir):
+
+cd technical-service
+php -S localhost:8000 router.php
+
+ardından http://localhost:8000 adresini açın.
+
+Deneme hesapları
+
+Bu hesaplar sadece bu proje için oluşturulmuştur.
+
+Rol	Ad Soyad	Kullanıcı adı	Şifre
+Yönetici	Service Manager	admin	admin123
+Yönetici	Selin Aksoy	selin	1234
+Teknisyen	Ahmet Usta	technician	1234
+Teknisyen	Mehmet Usta	technician2	1234
+Teknisyen	Hasan Kurt	hasan	1234
+Teknisyen	Burak Yıldırım	burak	1234
+Teknisyen	Oğuz Tan	oguz	1234
+Teknisyen	Serkan Avcı	serkan	1234
+Teknisyen	Kemal Şen	kemal	1234 (pasif hesap, giriş engellenir)
+Servis Personeli	Elif Demir	staff	1234
+Servis Personeli	Zeynep Aydın	zeynep	1234
+Servis Personeli	Merve Koç	merve	1234
+Servis Personeli	Can Erdem	can	1234
+
+Farklı aşamalarda (kayıt açıldı, arıza tespiti, onay bekleniyor, onarımda, test, teslime hazır, teslim edildi, iptal) ve farklı teknisyenlere atanmış 17 örnek servis kaydı vardır.
+
+Müşteri takip örneği: kod TS-A7K3P9, son 4 hane 4567
+
+Veriler nerede
+
+Tüm veriler data/ klasöründedir:
+
+data/services.json - servis kayıtları (parça, işçilik ve geçmişle birlikte)
+data/users.json - kullanıcılar, şifreler sadece hash olarak saklanır
+data/parts.json - parça kataloğu ve stok
+data/settings.json - saat ücreti ve KDV oranı
+
+Depoda bu dosyalarda sentetik örnek veriler bulunur. data/ klasörü silinirse bir sonraki sayfa açılışında aynı örnek verilerle yeniden oluşturulur.
+
+data/.htaccess dosyası tarayıcıdan doğrudan erişimi engeller (örneğin http://localhost/technical-service/data/users.json adresi 403 verir). Okuma ve yazma sadece PHP tarafından yapılır (includes/db.php). Dosyalar kaydedilirken kilitlenir; bir JSON dosyası bozuksa uygulama hata gösterir ve üzerine boş liste yazmaz.
+
+localStorage
+
+Tarayıcıda saklanır ve sayfa tekrar açıldığında uygulanır:
+
+Tema (koyu / açık) - üst menüdeki buton
+Liste sıralaması - liste tekrar açıldığında aynı şekilde sıralanır
+Liste sayfasındaki "Sadece yıldızlılar" seçeneği ve yıldızlanan kayıtlar
+Liste sayfasındaki kayıtlı filtreler ve son arama
+Müşteri sayfasındaki son takip kodu
+
+localStorage'a şifre, hash veya giriş bilgisi kaydedilmez.
+
+Doğrulama ve mesajlar
+Zorunlu alan ve değer kontrolleri PHP'de yapılır (HTML kontrolleri sadece ek önlemdir). Örnekler: boş ad, yanlış telefon formatı, negatif km, 0 veya daha düşük fiyat, stoktan fazla adet.
+Her işlemden sonra sayfanın üstünde başarı veya hata mesajı gösterilir.
+Boş liste: "No service records yet", arama sonucu yok: "No matching records found".
+Kayıt bulunamazsa hiçbir şey değiştirilmez ve hata mesajı gösterilir.
+Bilinen eksikler
+Kayıt olma (sign up) sayfası yoktur; kullanıcıları yönetici, Kullanıcılar sayfasından ekler.
+Teslim edilmiş veya iptal edilmiş kayıtlar artık düzenlenemez (sadece yönetici silebilir).
+Örnek verilerdeki tarihler, verinin ilk oluşturulduğu zamana göredir.
+
+
+
+
+# English
+
 # Technical Service System
 
 Internet Programming II (MBP281) term project.
@@ -102,4 +200,4 @@ No password, hash or login info is saved in localStorage.
 
 - There is no sign up page, users are added by the admin on the Users page.
 - Delivered or cancelled records can not be edited anymore (only admin can delete them).
-- Sample dates are relative to the time the data was first created.
+- Sample dates are relative to the time the data was first created. 
