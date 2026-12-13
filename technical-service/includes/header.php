@@ -9,7 +9,7 @@ function nav_link($file, $text, $page)
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="<?= LANG ?>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,6 +19,7 @@ function nav_link($file, $text, $page)
 </head>
 <body data-user="<?= e($user['id'] ?? 'guest') ?>">
 <script>
+    // apply saved theme before the page is drawn
     try {
         if (localStorage.getItem('ts_theme') === 'dark') document.body.classList.add('dark');
     } catch (e) {}
@@ -45,6 +46,10 @@ function nav_link($file, $text, $page)
             <?= nav_link('track.php', 'Customer Tracking', $page) ?>
         </nav>
         <div class="user-box">
+            <div class="lang-switch">
+                <a href="<?= e(page_url(['lang' => 'tr'])) ?>" class="<?= LANG === 'tr' ? 'on' : '' ?>">TR</a>
+                <a href="<?= e(page_url(['lang' => 'en'])) ?>" class="<?= LANG === 'en' ? 'on' : '' ?>">EN</a>
+            </div>
             <button type="button" class="theme-btn" id="themeBtn">Dark mode</button>
             <span><?= e($user['name']) ?> <small><?= ROLES[$user['role']] ?></small></span>
             <a href="logout.php" class="btn btn-small btn-light">Logout</a>
@@ -54,7 +59,13 @@ function nav_link($file, $text, $page)
             <?= nav_link('track.php', 'Track My Car', $page) ?>
             <?= nav_link('login.php', 'Staff Login', $page) ?>
         </nav>
-        <button type="button" class="theme-btn" id="themeBtn">Dark mode</button>
+        <div class="user-box">
+            <div class="lang-switch">
+                <a href="<?= e(page_url(['lang' => 'tr'])) ?>" class="<?= LANG === 'tr' ? 'on' : '' ?>">TR</a>
+                <a href="<?= e(page_url(['lang' => 'en'])) ?>" class="<?= LANG === 'en' ? 'on' : '' ?>">EN</a>
+            </div>
+            <button type="button" class="theme-btn" id="themeBtn">Dark mode</button>
+        </div>
     <?php endif; ?>
 </header>
 

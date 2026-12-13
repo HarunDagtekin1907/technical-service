@@ -1,4 +1,6 @@
 <?php
+// service statuses and the rules for moving between them
+
 const STATUSES = [
     'received'         => ['label' => 'Received',          'color' => 'gray'],
     'diagnosis'        => ['label' => 'Diagnosis',         'color' => 'blue'],
@@ -10,11 +12,16 @@ const STATUSES = [
     'cancelled'        => ['label' => 'Cancelled',         'color' => 'red'],
 ];
 
+// normal path, used for the progress bar
 const MAIN_FLOW = ['received', 'diagnosis', 'waiting_approval', 'in_repair', 'testing', 'ready', 'delivered'];
+
+// record is locked after these
 const CLOSED_STATUSES = ['delivered', 'cancelled'];
 
+// parts/labor can only be changed in these steps
 const EDITABLE_STATUSES = ['diagnosis', 'in_repair'];
 
+// current status => [next status => button text + who can do it]
 const TRANSITIONS = [
     'received' => [
         'diagnosis' => ['label' => 'Start diagnosis', 'roles' => ['technician', 'admin']],
@@ -50,6 +57,7 @@ function status_badge(string $status): string
     return '<span class="badge badge-' . $color . '">' . e(status_label($status)) . '</span>';
 }
 
+// returns an error message, or null if the move is allowed
 function check_transition(array $r, string $to, array $user, string $note, bool $skipCostCheck = false)
 {
     if (in_array($r['status'], CLOSED_STATUSES)) {
@@ -66,6 +74,7 @@ function check_transition(array $r, string $to, array $user, string $note, bool 
         return 'You are not allowed to do this step.';
     }
 
+    // technicians can only work on their own records
     if ($user['role'] === 'technician') {
         if ($r['technician_id'] && $r['technician_id'] !== $user['id']) {
             return 'This record is assigned to another technician.';
@@ -86,6 +95,7 @@ function check_transition(array $r, string $to, array $user, string $note, bool 
     return null;
 }
 
+// buttons the current user can see on this record
 function available_actions(array $r, array $user): array
 {
     if (in_array($r['status'], CLOSED_STATUSES)) return [];
@@ -110,6 +120,7 @@ function can_edit_cost(array $r, array $user): bool
     return $user['role'] === 'technician' && $r['technician_id'] === $user['id'];
 }
 
+// every action is saved with date + who did it + note
 function add_history(array &$r, array $user, string $action, string $note = '', $from = null, $to = null): void
 {
     $r['history'][] = [

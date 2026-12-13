@@ -1,6 +1,6 @@
 <?php
-// müşteri sayfası, giriş yapılması gerekmez
-// müşteri, takip kodunu ve telefon numarasının son 4 hanesini girer
+// customer page, no login needed
+// customer enters tracking code + last 4 digits of phone
 require 'includes/init.php';
 $user = current_user();
 

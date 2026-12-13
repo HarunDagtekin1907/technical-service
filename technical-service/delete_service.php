@@ -15,7 +15,7 @@ $deleted = update_json('services', function (array &$records) use ($id) {
 
     $r = $records[$i];
 
-// Bu kodda araç teslim edilmedi, bu yüzden parçalar rafa geri rafa gidiyor
+    // car was not delivered, so the parts go back to the shelf
     if ($r['status'] !== 'delivered') {
         foreach ($r['parts'] as $p) {
             if (!$p['part_id']) continue;

@@ -5,7 +5,7 @@ $user = require_login();
 $id = $_GET['id'] ?? '';
 $backUrl = 'service.php?id=' . urlencode($id);
 
-//   formda yapılanlar
+// ---------- form actions ----------
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     check_csrf();
     $action = $_POST['action'] ?? '';
@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $r = &$records[$i];
         $closed = in_array($r['status'], CLOSED_STATUSES);
 
-        // statü değişme
+        // change status
         if ($action === 'status') {
             $to = $_POST['to'] ?? '';
             $note = trim($_POST['note'] ?? '');
@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $err = check_transition($r, $to, $user, $note);
             if ($err) return $err;
 
-            //Teknisyen, teşhis sürecini başlatırken kaydı otomatik olarak alır.
+            // technician takes the record automatically when starting diagnosis
             if ($user['role'] === 'technician' && !$r['technician_id']) {
                 $r['technician_id'] = $user['id'];
             }
@@ -76,13 +76,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $partId = $_POST['part_id'] ?? '';
 
             if ($partId === 'other') {
-                // katalogta yer almayan parça 
+                // part that is not in the catalog
                 $name = trim($_POST['other_name'] ?? '');
                 $price = to_number($_POST['other_price'] ?? 0);
                 if (mb_strlen($name) < 2 || $price <= 0) return 'Enter a name and price for the part.';
                 $item = ['part_id' => null, 'name' => $name, 'unit_price' => $price];
             } else {
-                
+                // from catalog -> check stock and decrease it
                 $item = update_json('parts', function (array &$parts) use ($partId, $qty) {
                     foreach ($parts as &$p) {
                         if ($p['id'] !== $partId) continue;
@@ -175,7 +175,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     redirect($backUrl);
 }
 
-// sayfa
+// ---------- page ----------
 $records = read_json('services');
 $i = find_index($records, $id);
 if ($i === null) {

@@ -207,11 +207,11 @@
         "km": 45000,
         "complaint": "Check engine light is on, shaking at idle.",
         "status": "received",
-        "technician_id": "u2",
+        "technician_id": null,
         "created_by": "u4",
         "tax_rate": 20,
         "created_at": "2026-12-13 20:17:22",
-        "updated_at": "2026-12-13 22:15:56",
+        "updated_at": "2026-12-13 20:17:22",
         "parts": [],
         "labor": [],
         "history": [
@@ -224,16 +224,6 @@
                 "from": null,
                 "to": "received",
                 "note": "Customer left the car, will call in the evening."
-            },
-            {
-                "date": "2026-12-13 22:15:56",
-                "user_id": "u2",
-                "user": "Ahmet Usta",
-                "role": "technician",
-                "action": "Technician assigned",
-                "from": null,
-                "to": null,
-                "note": "Ahmet Usta took the record."
             }
         ]
     },

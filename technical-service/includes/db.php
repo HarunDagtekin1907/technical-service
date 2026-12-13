@@ -1,4 +1,6 @@
 <?php
+// json file storage (no database)
+
 function data_path(string $name): string
 {
     return DATA_DIR . '/' . $name . '.json';
@@ -23,6 +25,7 @@ function read_json(string $name): array
     return decode_or_fail($name, $content);
 }
 
+// if the file is broken we stop here instead of saving an empty list over it
 function decode_or_fail(string $name, $content): array
 {
     if (trim((string)$content) === '') {
@@ -35,6 +38,8 @@ function decode_or_fail(string $name, $content): array
     return $data;
 }
 
+// read + change + write while the file is locked
+// so two users saving at the same time don't break the file
 function update_json(string $name, callable $callback)
 {
     $fp = fopen(data_path($name), 'c+');

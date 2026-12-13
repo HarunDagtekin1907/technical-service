@@ -1,4 +1,5 @@
 <?php
+// printable job card / receipt for one service record
 require 'includes/init.php';
 $user = require_login();
 
@@ -13,7 +14,7 @@ $r = $records[$i];
 $cost = calculate_cost($r);
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="<?= LANG ?>">
 <head>
     <meta charset="UTF-8">
     <title><?= e($r['record_no']) ?> - Service Receipt</title>

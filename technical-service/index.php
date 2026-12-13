@@ -15,14 +15,14 @@ $sort = $_GET['sort'] ?? 'newest';
 if (!isset(SORT_OPTIONS[$sort])) $sort = 'newest';
 $records = sort_records($records, $sort);
 
-// Sayfa başına 10 kayıt olması için
+// 10 records per page
 $perPage = 10;
 $totalFound = count($records);
 $totalPages = max(1, (int)ceil($totalFound / $perPage));
 $currentPage = min($totalPages, max(1, (int)($_GET['page'] ?? 1)));
 $records = array_slice($records, ($currentPage - 1) * $perPage, $perPage);
 
-// yönetici için kısa özet
+// small summary for the admin
 $monthRevenue = 0;
 $monthDelivered = 0;
 $openCount = 0;
@@ -37,6 +37,7 @@ $hasFilter = implode('', $filters) !== '';
 $showDetails = $filters['serial_no'] . $filters['phone'] . $filters['customer'] . $filters['tracking_code']
     . $filters['from'] . $filters['to'] . $filters['technician'] !== '';
 
+// count per status for the boxes at the top
 $counts = array_fill_keys(array_keys(STATUSES), 0);
 foreach ($allRecords as $r) {
     $counts[$r['status']]++;
@@ -117,7 +118,7 @@ require 'includes/header.php';
         </div>
     </details>
 
-    <!-- kaydedilmiş filtreler localStorage'da tutulur, bkz. app.js (ÖENMLİ !!) -->
+    <!-- saved filters are kept in localStorage, see app.js -->
     <div class="saved-filters">
         <span id="lastSearch"></span>
         <span id="savedFilters"></span>

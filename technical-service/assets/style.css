@@ -268,3 +268,9 @@ body.dark .card.highlight { border-color: #2f4a8a; box-shadow: 0 0 0 3px #1a2742
     .receipt { box-shadow: none; margin: 0; padding: 0; max-width: none; }
 }
 .print-actions .btn-light { background: #fff; }
+
+/* language switch */
+.lang-switch { display: flex; border: 1px solid #3a4766; border-radius: 6px; overflow: hidden; }
+.lang-switch a { color: #c7cfe0; padding: .35rem .6rem; font-size: .8rem; font-weight: 700; }
+.lang-switch a:hover { background: #263354; text-decoration: none; }
+.lang-switch a.on { background: var(--primary); color: #fff; }

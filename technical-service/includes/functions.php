@@ -26,6 +26,7 @@ function show_date($date, $withTime = true): string
     return date($withTime ? 'd.m.Y H:i' : 'd.m.Y', strtotime($date));
 }
 
+// lowercase + remove turkish chars, so "yilmaz" finds "Yılmaz"
 function normalize(string $text): string
 {
     $text = str_replace(['I', 'İ'], ['ı', 'i'], $text);
@@ -38,6 +39,7 @@ function digits_only(string $text): string
     return preg_replace('/\D+/', '', $text);
 }
 
+// accepts both 12.5 and 12,5
 function to_number($value): float
 {
     $value = str_replace([' ', ','], ['', '.'], (string)$value);
@@ -80,6 +82,8 @@ function find_index(array $records, string $id)
     return null;
 }
 
+// tracking code for the customer, like TS-K4P9QX
+// (no 0/O or 1/I so people don't mix them up)
 function make_tracking_code(array $records): string
 {
     $chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -95,6 +99,7 @@ function make_tracking_code(array $records): string
     return $code;
 }
 
+// SRV-2026-0001, SRV-2026-0002 ...
 function make_record_no(array $records): string
 {
     $year = date('Y');
@@ -183,6 +188,7 @@ function filter_records(array $records, array $f, $user = null): array
         $result[] = $r;
     }
 
+    // newest first
     usort($result, function ($a, $b) {
         return strcmp($b['created_at'], $a['created_at']);
     });
@@ -217,6 +223,7 @@ function technicians(): array
     return $list;
 }
 
+// used by both new_service.php and edit_service.php
 function validate_service_form(array $post): array
 {
     $form = [];
@@ -283,12 +290,14 @@ function sort_records(array $records, string $sort): array
     return $records;
 }
 
+// how many days the car has been in the service
 function days_in_service(array $r): int
 {
     $end = in_array($r['status'], CLOSED_STATUSES) ? strtotime($r['updated_at']) : time();
     return max(0, (int)floor(($end - strtotime($r['created_at'])) / 86400));
 }
 
+// keeps the current filters in the link, only changes the given values
 function page_url(array $changes): string
 {
     $params = array_merge($_GET, $changes);

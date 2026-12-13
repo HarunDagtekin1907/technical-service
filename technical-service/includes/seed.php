@@ -1,4 +1,6 @@
 <?php
+// creates the data folder and some sample data on first run
+// delete the data folder to start from zero
 
 function setup_data(): void
 {
@@ -138,6 +140,9 @@ function sample_services(): array
     ];
 }
 
+
+// more sample records so the list doesn't look empty
+// [customer, phone, plate, brand, model, vin, km, complaint, status, technician, staff, days ago, parts, labor]
 function more_services(): array
 {
     $rows = [
@@ -171,7 +176,7 @@ function more_services(): array
         'delivered' => 'Car delivered and payment received.',
         'cancelled' => 'Customer did not approve the cost.',
     ];
-    // her bir adımı kimin gerçekleştirdiği
+    // who does each step
     $doneBy = [
         'diagnosis' => 'tech', 'waiting_approval' => 'tech', 'in_repair' => 'staff',
         'testing' => 'tech', 'ready' => 'tech', 'delivered' => 'staff', 'cancelled' => 'staff',
@@ -187,7 +192,7 @@ function more_services(): array
         $time = strtotime("-$daysAgo days 09:00") + $k * 600;
         $date = function () use (&$time) {
             $d = date('Y-m-d H:i:s', $time);
-            $time += 5400; 
+            $time += 5400; // next step 1.5 hours later
             return $d;
         };
 
@@ -209,6 +214,7 @@ function more_services(): array
         $r['created_at'] = $date();
         $r['history'][] = history_row($r['created_at'], $staff, $staffName, 'staff', 'Record opened', null, 'received', $notes['received']);
 
+        // walk the normal path up to the current status
         $path = $status === 'cancelled' ? ['diagnosis', 'waiting_approval', 'cancelled'] : array_slice(MAIN_FLOW, 1, array_search($status, MAIN_FLOW));
         $prev = 'received';
         foreach ($path as $step) {

@@ -12,6 +12,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
+// show a simple error page instead of a white screen
 set_exception_handler(function ($e) {
     http_response_code(500);
     echo '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Error</title>'
@@ -25,5 +26,11 @@ require __DIR__ . '/functions.php';
 require __DIR__ . '/workflow.php';
 require __DIR__ . '/auth.php';
 require __DIR__ . '/seed.php';
+require __DIR__ . '/lang.php';
+
+define('LANG', current_lang());
+if (LANG === 'tr') {
+    ob_start('translate_page');
+}
 
 setup_data();

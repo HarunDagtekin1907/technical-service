@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $r = &$records[$i];
             if (in_array($r['status'], CLOSED_STATUSES)) return 'This record is closed, it can not be edited.';
 
-            // yalnızca bilgi alanlarını güncelle; id / durum / maliyetler aynı kalır.
+            // only update the info fields, id / status / costs stay the same
             $r['customer_name'] = $form['customer_name'];
             $r['phone'] = $form['phone_clean'];
             $r['email'] = $form['email'];
