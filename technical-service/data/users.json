@@ -1,0 +1,119 @@
+[
+    {
+        "id": "u1",
+        "name": "Service Manager",
+        "username": "admin",
+        "password_hash": "$2y$10$unnXHXYX6N3gcUs71MhJSO6lGJmD6jCwMGSS7rER.294Uaz1KD/J2",
+        "role": "admin",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u2",
+        "name": "Ahmet Usta",
+        "username": "technician",
+        "password_hash": "$2y$10$ca5nRbrlB4rw7Zp3N9NUI.ltu/yjLL5EZKlCxP3LY4/xoB31w1v3O",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u3",
+        "name": "Mehmet Usta",
+        "username": "technician2",
+        "password_hash": "$2y$10$tg7S.S6zy15/b.MsKrqPF.0BOPEfqi8l6bf9qnJk1VbOf1dz8jLFW",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u4",
+        "name": "Elif Demir",
+        "username": "staff",
+        "password_hash": "$2y$10$H.h3zsnNGJPBCSDCacC6COjuVGPapw/0qTUtPQ2a0RL6zW6Bj4kJm",
+        "role": "staff",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u5",
+        "name": "Selin Aksoy",
+        "username": "selin",
+        "password_hash": "$2y$10$cLSB9RB38wE/80MyW4EYkuKw2cQzzUBCpJjW.NDtY/8oBe.woLQGO",
+        "role": "admin",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u6",
+        "name": "Hasan Kurt",
+        "username": "hasan",
+        "password_hash": "$2y$10$azeHDfS51aVr6YHdy8KYfO5NfarVnRmksECGW2lClEnGK5xmKpDvW",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u7",
+        "name": "Burak Yıldırım",
+        "username": "burak",
+        "password_hash": "$2y$10$gBTLOQ7YZxY6stOld/cebeZ.do.ESsg6geEwxli/ysz0OJQKnC6Hi",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u8",
+        "name": "Oğuz Tan",
+        "username": "oguz",
+        "password_hash": "$2y$10$GQHfaliJPMd.8IQ/6slIiOPEf8jOuuQpyAaI3KVoW.IO3D8yOd6V6",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u9",
+        "name": "Serkan Avcı",
+        "username": "serkan",
+        "password_hash": "$2y$10$ViZ9REG6XOGkm6Eq2wEpwOEBFS63Caj15mzUUut0suMepPX9PEVm6",
+        "role": "technician",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u10",
+        "name": "Kemal Şen",
+        "username": "kemal",
+        "password_hash": "$2y$10$b8Xjs1SUk9zsgCQTL0AkN.NdesbH6NiUi337NLfLy24BUF2v.wE66",
+        "role": "technician",
+        "active": false,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u11",
+        "name": "Zeynep Aydın",
+        "username": "zeynep",
+        "password_hash": "$2y$10$ogv74gyMNfli2IkrQZ2TKOXLhuPq/jqPII0zRT2gnqDSy74BdAtmi",
+        "role": "staff",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u12",
+        "name": "Merve Koç",
+        "username": "merve",
+        "password_hash": "$2y$10$wFQ4dpidWM7GdV2W50n2uuSqBGlL4JCWHtSpP2ejyarrSTuJ6S3x.",
+        "role": "staff",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    },
+    {
+        "id": "u13",
+        "name": "Can Erdem",
+        "username": "can",
+        "password_hash": "$2y$10$ZSfMx8tnsjMe0ZnHru1Zr.Tx2g7h8hhNnVGlbhpV6CTQdH21ZcaIe",
+        "role": "staff",
+        "active": true,
+        "created_at": "2026-12-13 21:17:22"
+    }
+]
