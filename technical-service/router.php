@@ -1,9 +1,9 @@
 <?php
-// only for php built-in server: php -S localhost:8000 router.php
-// (it doesn't read .htaccess so we block data/ and includes/ here)
-$path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
-if (preg_match('#^/(data|includes)(/|$)#i', $path)) {
+// sadece php'nin kendi sunucusu için: php -S localhost:8000 router.php
+// (.htaccess okumadığı için data/ ve includes/ klasörlerini burada kapatıyoruz)
+$yol = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if (preg_match('#^/(data|includes|dil)(/|$)#i', $yol)) {
     http_response_code(403);
-    exit('Forbidden');
+    exit('Erişim engellendi');
 }
 return false;

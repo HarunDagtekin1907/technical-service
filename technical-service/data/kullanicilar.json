@@ -1,0 +1,119 @@
+[
+    {
+        "id": "u1",
+        "ad_soyad": "Servis Müdürü",
+        "kullanici_adi": "admin",
+        "sifre_hash": "$2y$10$RdsIMasZ.dCgaCLOCk3lcu6AKxG//S.fZaSBN/oj5D53Aaw1iLfiK",
+        "rol": "yonetici",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u2",
+        "ad_soyad": "Ahmet Usta",
+        "kullanici_adi": "ahmet",
+        "sifre_hash": "$2y$10$14qhm1b/w1MlauMfVBvZ0.nKWAFNkH5Tsihz2cb/6ZxolGLsX.INa",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u3",
+        "ad_soyad": "Mehmet Usta",
+        "kullanici_adi": "mehmet",
+        "sifre_hash": "$2y$10$1UBF7OF0lWyzbPpZdHAs3u6LU5BZtE6BXc6K8vF.gRCdTfth.Hg1.",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u4",
+        "ad_soyad": "Elif Demir",
+        "kullanici_adi": "elif",
+        "sifre_hash": "$2y$10$Z8ZmWCqSWEVXe7fTI4lys.QBx/awo3DSsacAxGGYTerA/ryuIHMdu",
+        "rol": "personel",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u5",
+        "ad_soyad": "Selin Aksoy",
+        "kullanici_adi": "selin",
+        "sifre_hash": "$2y$10$9ybqqwatWR3JjZaeUVSST.Iycxblb9RcBvtLp4AlM/eWPhZzuQAJq",
+        "rol": "yonetici",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u6",
+        "ad_soyad": "Hasan Kurt",
+        "kullanici_adi": "hasan",
+        "sifre_hash": "$2y$10$/WLScgroxjmNv9ZAY7sDvueW9R5hyYtHirrBlkkgPsmbCV7NkXrCu",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u7",
+        "ad_soyad": "Burak Yıldırım",
+        "kullanici_adi": "burak",
+        "sifre_hash": "$2y$10$h/4ou6wnXlDuvqQmC4hjhuzMC1aV.biQFOSdl/0uUE1tilc5lJmBS",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u8",
+        "ad_soyad": "Oğuz Tan",
+        "kullanici_adi": "oguz",
+        "sifre_hash": "$2y$10$xbX9Wq49.HXqeaITAH2xnetBVPoSm/m6FZuEIaWjK3B2VVjW8lbmu",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u9",
+        "ad_soyad": "Serkan Avcı",
+        "kullanici_adi": "serkan",
+        "sifre_hash": "$2y$10$Fg4Ni0WaWtZdBdrEdEIFZeA2plMed49YdYqI7gM3BwFqogBGKdJ4e",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u10",
+        "ad_soyad": "Kemal Şen",
+        "kullanici_adi": "kemal",
+        "sifre_hash": "$2y$10$W2rudvWvss.orIrZDt9p/O2BQ8NEaW5Jl0L/00N1zu7lNp1T6Y5JC",
+        "rol": "teknisyen",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u11",
+        "ad_soyad": "Zeynep Aydın",
+        "kullanici_adi": "zeynep",
+        "sifre_hash": "$2y$10$iiG7ZKSbTM1u.8yXcQtY5e5BNtXkajT.IVyuUB.tAJjvI7D2cAy9W",
+        "rol": "personel",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u12",
+        "ad_soyad": "Merve Koç",
+        "kullanici_adi": "merve",
+        "sifre_hash": "$2y$10$4PbLpaWk4ibUiKjhUxhPGeFe3ymBOLz0FIYHwddVCYmvqyTueONxC",
+        "rol": "personel",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    },
+    {
+        "id": "u13",
+        "ad_soyad": "Can Erdem",
+        "kullanici_adi": "can",
+        "sifre_hash": "$2y$10$nYRjwD74RAx59HOCNJ1B1.Og73vyn/0amKlDiOJMpbVx0JOcTZlVu",
+        "rol": "personel",
+        "aktif": true,
+        "olusturma_tarihi": "2026-12-15 00:03:45"
+    }
+]

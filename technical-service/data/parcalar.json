@@ -1,0 +1,72 @@
+[
+    {
+        "id": "p1",
+        "kod": "YF-001",
+        "ad": "Yağ filtresi",
+        "fiyat": 350,
+        "stok": 25
+    },
+    {
+        "id": "p2",
+        "kod": "MY-530",
+        "ad": "Motor yağı 5W-30 (4L)",
+        "fiyat": 1450,
+        "stok": 18
+    },
+    {
+        "id": "p3",
+        "kod": "HF-010",
+        "ad": "Hava filtresi",
+        "fiyat": 420,
+        "stok": 20
+    },
+    {
+        "id": "p4",
+        "kod": "PF-020",
+        "ad": "Polen filtresi",
+        "fiyat": 300,
+        "stok": 15
+    },
+    {
+        "id": "p5",
+        "kod": "FB-100",
+        "ad": "Ön fren balatası",
+        "fiyat": 1850,
+        "stok": 8
+    },
+    {
+        "id": "p6",
+        "kod": "FD-110",
+        "ad": "Ön fren diski",
+        "fiyat": 2100,
+        "stok": 6
+    },
+    {
+        "id": "p7",
+        "kod": "TS-200",
+        "ad": "Triger seti",
+        "fiyat": 6200,
+        "stok": 3
+    },
+    {
+        "id": "p8",
+        "kod": "AK-072",
+        "ad": "Akü 72Ah",
+        "fiyat": 3900,
+        "stok": 5
+    },
+    {
+        "id": "p9",
+        "kod": "SL-300",
+        "ad": "Silecek takımı",
+        "fiyat": 480,
+        "stok": 12
+    },
+    {
+        "id": "p10",
+        "kod": "BJ-040",
+        "ad": "Buji takımı (4 adet)",
+        "fiyat": 960,
+        "stok": 1
+    }
+]

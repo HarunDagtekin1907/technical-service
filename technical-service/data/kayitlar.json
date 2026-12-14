@@ -1,0 +1,4162 @@
+[
+    {
+        "id": "k1",
+        "kayit_no": "SRV-2026-0001",
+        "takip_kodu": "TS-A7K3P9",
+        "musteri_adi": "Ayşe Yılmaz",
+        "telefon": "05321234567",
+        "eposta": "",
+        "plaka": "35 ABC 123",
+        "marka": "Renault",
+        "model": "Clio",
+        "seri_no": "VF1RJA00012345678",
+        "km": 84500,
+        "sikayet": "Fren yaparken ön taraftan ses geliyor.",
+        "durum": "onay_bekliyor",
+        "teknisyen_id": "u2",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-13 09:00:00",
+        "guncelleme_tarihi": "2026-12-13 12:00:00",
+        "parcalar": [
+            {
+                "id": "k1p0",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-12-13 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k1i0",
+                "aciklama": "Balata değişimi ve fren kontrolü",
+                "saat": 1.5,
+                "ucret": 750,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-12-13 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-13 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-13 10:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-13 12:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            }
+        ]
+    },
+    {
+        "id": "k2",
+        "kayit_no": "SRV-2026-0002",
+        "takip_kodu": "TS-M4Q8R2",
+        "musteri_adi": "Mehmet Kaya",
+        "telefon": "05439876543",
+        "eposta": "",
+        "plaka": "35 KLM 456",
+        "marka": "Fiat",
+        "model": "Egea",
+        "seri_no": "ZFA35600006123456",
+        "km": 120300,
+        "sikayet": "Periyodik bakım (120.000 km).",
+        "durum": "hazir",
+        "teknisyen_id": "u3",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-14 09:10:00",
+        "guncelleme_tarihi": "2026-12-14 16:40:00",
+        "parcalar": [
+            {
+                "id": "k2p0",
+                "parca_id": "p1",
+                "ad": "Yağ filtresi",
+                "adet": 1,
+                "birim_fiyat": 350,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-12-14 10:40:00"
+            },
+            {
+                "id": "k2p1",
+                "parca_id": "p2",
+                "ad": "Motor yağı 5W-30 (4L)",
+                "adet": 1,
+                "birim_fiyat": 1450,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-12-14 10:40:00"
+            },
+            {
+                "id": "k2p2",
+                "parca_id": "p3",
+                "ad": "Hava filtresi",
+                "adet": 1,
+                "birim_fiyat": 420,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-12-14 10:40:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k2i0",
+                "aciklama": "Periyodik bakım işçiliği",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-12-14 10:40:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-14 09:10:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-14 10:40:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-14 12:10:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-14 13:40:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-14 15:10:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-12-14 16:40:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            }
+        ]
+    },
+    {
+        "id": "k3",
+        "kayit_no": "SRV-2026-0003",
+        "takip_kodu": "TS-Z2X6C5",
+        "musteri_adi": "Zeynep Demir",
+        "telefon": "05051112233",
+        "eposta": "",
+        "plaka": "34 XYZ 789",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "seri_no": "NMTBZ3BE70R123456",
+        "km": 45000,
+        "sikayet": "Motor arıza lambası yanıyor, rölantide titreme var.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-14 23:03:45",
+        "guncelleme_tarihi": "2026-12-15 00:32:48",
+        "parcalar": [
+            {
+                "parca_id": "p10",
+                "ad": "Buji takımı (4 adet)",
+                "birim_fiyat": 960,
+                "id": "fb5bd2dd3ecd",
+                "adet": 1,
+                "ekleyen": "Servis Müdürü",
+                "tarih": "2026-12-15 00:25:49"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "9ad4a4b395d6",
+                "aciklama": "Buji takımı değişti.",
+                "saat": 2,
+                "ucret": 1000,
+                "ekleyen": "Servis Müdürü",
+                "tarih": "2026-12-15 00:30:52"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-14 23:03:45",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-15 00:23:45",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Teknisyen atandı",
+                "eski": null,
+                "yeni": null,
+                "not": "Oğuz Tan atandı."
+            },
+            {
+                "tarih": "2026-12-15 00:24:31",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Motor arızası"
+            },
+            {
+                "tarih": "2026-12-15 00:25:49",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Parça eklendi",
+                "eski": null,
+                "yeni": null,
+                "not": "1 x Buji takımı (4 adet) (960,00 ₺)"
+            },
+            {
+                "tarih": "2026-12-15 00:26:28",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "İşçilik eklendi",
+                "eski": null,
+                "yeni": null,
+                "not": "Buji takımı değişti. - 12.3 saat (12.300,00 ₺)"
+            },
+            {
+                "tarih": "2026-12-15 00:26:49",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "İşçilik çıkarıldı",
+                "eski": null,
+                "yeni": null,
+                "not": "Buji takımı değişti."
+            },
+            {
+                "tarih": "2026-12-15 00:27:01",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "İşçilik eklendi",
+                "eski": null,
+                "yeni": null,
+                "not": "Buji takımı değişti. - 12.3 saat (12,30 ₺)"
+            },
+            {
+                "tarih": "2026-12-15 00:30:12",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "İşçilik çıkarıldı",
+                "eski": null,
+                "yeni": null,
+                "not": "Buji takımı değişti."
+            },
+            {
+                "tarih": "2026-12-15 00:30:52",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "İşçilik eklendi",
+                "eski": null,
+                "yeni": null,
+                "not": "Buji takımı değişti. - 2 saat (2.000,00 ₺)"
+            },
+            {
+                "tarih": "2026-12-15 00:31:25",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Onaylıyor musunuz"
+            },
+            {
+                "tarih": "2026-12-15 00:32:16",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Onaylandı."
+            },
+            {
+                "tarih": "2026-12-15 00:32:31",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarıldı."
+            },
+            {
+                "tarih": "2026-12-15 00:32:39",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Testi başarılı"
+            },
+            {
+                "tarih": "2026-12-15 00:32:48",
+                "kullanici_id": "u1",
+                "kullanici": "Servis Müdürü",
+                "rol": "yonetici",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Hazır."
+            }
+        ]
+    },
+    {
+        "id": "k4",
+        "kayit_no": "SRV-2026-0004",
+        "takip_kodu": "TS-YSQ9YV",
+        "musteri_adi": "Ali Şimşek",
+        "telefon": "05301234501",
+        "eposta": "",
+        "plaka": "35 BDR 410",
+        "marka": "Volkswagen",
+        "model": "Passat",
+        "seri_no": "WVWZZZ3CZ8E123401",
+        "km": 156000,
+        "sikayet": "Triger değişim zamanı geldi.",
+        "durum": "onarimda",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-14 09:30:00",
+        "guncelleme_tarihi": "2026-12-14 14:00:00",
+        "parcalar": [
+            {
+                "id": "k4p0",
+                "parca_id": "p7",
+                "ad": "Triger seti",
+                "adet": 1,
+                "birim_fiyat": 6200,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-14 11:00:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k4i0",
+                "aciklama": "Triger seti değişimi",
+                "saat": 3,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-14 11:00:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-14 09:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-14 11:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-14 12:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-14 14:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            }
+        ]
+    },
+    {
+        "id": "k5",
+        "kayit_no": "SRV-2026-0005",
+        "takip_kodu": "TS-35EN97",
+        "musteri_adi": "Burcu Kara",
+        "telefon": "05312223344",
+        "eposta": "",
+        "plaka": "35 FG 2231",
+        "marka": "Hyundai",
+        "model": "i20",
+        "seri_no": "NLHBB51CBKZ123402",
+        "km": 38000,
+        "sikayet": "Akü bitmiş, araç çalışmıyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u7",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-09 09:40:00",
+        "guncelleme_tarihi": "2026-12-09 18:40:00",
+        "parcalar": [
+            {
+                "id": "k5p0",
+                "parca_id": "p8",
+                "ad": "Akü 72Ah",
+                "adet": 1,
+                "birim_fiyat": 3900,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-12-09 11:10:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k5i0",
+                "aciklama": "Akü değişimi ve şarj testi",
+                "saat": 0.5,
+                "ucret": 750,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-12-09 11:10:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-09 09:40:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-09 11:10:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-09 12:40:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-09 14:10:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-09 15:40:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-12-09 17:10:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-12-09 18:40:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k6",
+        "kayit_no": "SRV-2026-0006",
+        "takip_kodu": "TS-HN6B9G",
+        "musteri_adi": "Cem Doğan",
+        "telefon": "05423334455",
+        "eposta": "",
+        "plaka": "35 CD 789",
+        "marka": "Ford",
+        "model": "Focus",
+        "seri_no": "WF0PXXGCHPJ123403",
+        "km": 97000,
+        "sikayet": "Periyodik bakım ve silecekler.",
+        "durum": "test",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-13 09:50:00",
+        "guncelleme_tarihi": "2026-12-13 15:50:00",
+        "parcalar": [
+            {
+                "id": "k6p0",
+                "parca_id": "p1",
+                "ad": "Yağ filtresi",
+                "adet": 1,
+                "birim_fiyat": 350,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-13 11:20:00"
+            },
+            {
+                "id": "k6p1",
+                "parca_id": "p2",
+                "ad": "Motor yağı 5W-30 (4L)",
+                "adet": 1,
+                "birim_fiyat": 1450,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-13 11:20:00"
+            },
+            {
+                "id": "k6p2",
+                "parca_id": "p9",
+                "ad": "Silecek takımı",
+                "adet": 1,
+                "birim_fiyat": 480,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-13 11:20:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k6i0",
+                "aciklama": "Periyodik bakım işçiliği",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-13 11:20:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-13 09:50:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-13 11:20:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-13 12:50:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-13 14:20:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-13 15:50:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            }
+        ]
+    },
+    {
+        "id": "k7",
+        "kayit_no": "SRV-2026-0007",
+        "takip_kodu": "TS-U4C9X4",
+        "musteri_adi": "Derya Öztürk",
+        "telefon": "05054445566",
+        "eposta": "",
+        "plaka": "34 DRY 55",
+        "marka": "Honda",
+        "model": "Civic",
+        "seri_no": "NLAFC1760MW123404",
+        "km": 61000,
+        "sikayet": "Frenlerden gıcırtı sesi geliyor.",
+        "durum": "ariza_tespiti",
+        "teknisyen_id": "u9",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-15 10:00:00",
+        "guncelleme_tarihi": "2026-12-15 11:30:00",
+        "parcalar": [],
+        "iscilik": [],
+        "gecmis": [
+            {
+                "tarih": "2026-12-15 10:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-15 11:30:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            }
+        ]
+    },
+    {
+        "id": "k8",
+        "kayit_no": "SRV-2026-0008",
+        "takip_kodu": "TS-H2WQB2",
+        "musteri_adi": "Erkan Bulut",
+        "telefon": "05335556677",
+        "eposta": "",
+        "plaka": "35 EB 1907",
+        "marka": "Opel",
+        "model": "Astra",
+        "seri_no": "W0LBD6EB5KG123405",
+        "km": 132000,
+        "sikayet": "Klimadan kötü koku geliyor.",
+        "durum": "hazir",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-12 10:10:00",
+        "guncelleme_tarihi": "2026-12-12 17:40:00",
+        "parcalar": [
+            {
+                "id": "k8p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-12 11:40:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k8i0",
+                "aciklama": "Klima temizliği",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-12 11:40:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-12 10:10:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-12 11:40:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-12 13:10:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-12 14:40:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-12 16:10:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-12-12 17:40:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            }
+        ]
+    },
+    {
+        "id": "k9",
+        "kayit_no": "SRV-2026-0009",
+        "takip_kodu": "TS-49L2PD",
+        "musteri_adi": "Funda Çakır",
+        "telefon": "05446667788",
+        "eposta": "",
+        "plaka": "35 FC 600",
+        "marka": "Peugeot",
+        "model": "208",
+        "seri_no": "VR3UPHNKSKT123406",
+        "km": 25000,
+        "sikayet": "Motor arıza lambası yandı.",
+        "durum": "kayit_acildi",
+        "teknisyen_id": null,
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-15 10:20:00",
+        "guncelleme_tarihi": "2026-12-15 10:20:00",
+        "parcalar": [],
+        "iscilik": [],
+        "gecmis": [
+            {
+                "tarih": "2026-12-15 10:20:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            }
+        ]
+    },
+    {
+        "id": "k10",
+        "kayit_no": "SRV-2026-0010",
+        "takip_kodu": "TS-FZ5FYS",
+        "musteri_adi": "Gürkan Acar",
+        "telefon": "05367778899",
+        "eposta": "",
+        "plaka": "09 GA 909",
+        "marka": "Dacia",
+        "model": "Duster",
+        "seri_no": "UU1HSDACN5K123407",
+        "km": 88000,
+        "sikayet": "Ön frenler zayıf tutuyor.",
+        "durum": "onay_bekliyor",
+        "teknisyen_id": "u7",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-14 10:30:00",
+        "guncelleme_tarihi": "2026-12-14 13:30:00",
+        "parcalar": [
+            {
+                "id": "k10p0",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-12-14 12:00:00"
+            },
+            {
+                "id": "k10p1",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-12-14 12:00:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k10i0",
+                "aciklama": "Balata ve disk değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-12-14 12:00:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-14 10:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-14 12:00:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-14 13:30:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            }
+        ]
+    },
+    {
+        "id": "k11",
+        "kayit_no": "SRV-2026-0011",
+        "takip_kodu": "TS-GNHRCB",
+        "musteri_adi": "Hülya Tekin",
+        "telefon": "05078889900",
+        "eposta": "",
+        "plaka": "35 HT 4545",
+        "marka": "Skoda",
+        "model": "Octavia",
+        "seri_no": "TMBJJ7NE6L0123408",
+        "km": 74000,
+        "sikayet": "Bakım için fiyat istedi, yaptırmaktan vazgeçti.",
+        "durum": "iptal",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-10 10:40:00",
+        "guncelleme_tarihi": "2026-12-10 15:10:00",
+        "parcalar": [
+            {
+                "id": "k11p0",
+                "parca_id": "p1",
+                "ad": "Yağ filtresi",
+                "adet": 1,
+                "birim_fiyat": 350,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-10 12:10:00"
+            },
+            {
+                "id": "k11p1",
+                "parca_id": "p2",
+                "ad": "Motor yağı 5W-30 (4L)",
+                "adet": 1,
+                "birim_fiyat": 1450,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-10 12:10:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k11i0",
+                "aciklama": "Periyodik bakım işçiliği",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-12-10 12:10:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-10 10:40:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-10 12:10:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-10 13:40:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-10 15:10:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "iptal",
+                "not": "Müşteri maliyeti onaylamadı."
+            }
+        ]
+    },
+    {
+        "id": "k12",
+        "kayit_no": "SRV-2026-0012",
+        "takip_kodu": "TS-K6GSSB",
+        "musteri_adi": "İsmail Uçar",
+        "telefon": "05389990011",
+        "eposta": "",
+        "plaka": "35 IU 321",
+        "marka": "Toyota",
+        "model": "Yaris",
+        "seri_no": "VNKKD3D300A123409",
+        "km": 52000,
+        "sikayet": "Periyodik bakım.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u9",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-06 10:50:00",
+        "guncelleme_tarihi": "2026-12-06 19:50:00",
+        "parcalar": [
+            {
+                "id": "k12p0",
+                "parca_id": "p1",
+                "ad": "Yağ filtresi",
+                "adet": 1,
+                "birim_fiyat": 350,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-06 12:20:00"
+            },
+            {
+                "id": "k12p1",
+                "parca_id": "p2",
+                "ad": "Motor yağı 5W-30 (4L)",
+                "adet": 1,
+                "birim_fiyat": 1450,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-06 12:20:00"
+            },
+            {
+                "id": "k12p2",
+                "parca_id": "p3",
+                "ad": "Hava filtresi",
+                "adet": 1,
+                "birim_fiyat": 420,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-06 12:20:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k12i0",
+                "aciklama": "Periyodik bakım işçiliği",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-06 12:20:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-06 10:50:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-06 12:20:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-06 13:50:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-06 15:20:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-06 16:50:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-12-06 18:20:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-12-06 19:50:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k13",
+        "kayit_no": "SRV-2026-0013",
+        "takip_kodu": "TS-TFKKE7",
+        "musteri_adi": "Jale Ersoy",
+        "telefon": "05551112299",
+        "eposta": "",
+        "plaka": "35 JE 77",
+        "marka": "Renault",
+        "model": "Megane",
+        "seri_no": "VF1RFB00X63123410",
+        "km": 143000,
+        "sikayet": "Yüksek hızda fren yaparken araç titriyor.",
+        "durum": "onarimda",
+        "teknisyen_id": "u2",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-13 11:00:00",
+        "guncelleme_tarihi": "2026-12-13 15:30:00",
+        "parcalar": [
+            {
+                "id": "k13p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-12-13 12:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k13i0",
+                "aciklama": "Fren diski değişimi",
+                "saat": 1.5,
+                "ucret": 750,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-12-13 12:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-13 11:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-13 12:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-13 14:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-13 15:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            }
+        ]
+    },
+    {
+        "id": "k14",
+        "kayit_no": "SRV-2026-0014",
+        "takip_kodu": "TS-J64YNR",
+        "musteri_adi": "Kaan Polat",
+        "telefon": "05362223311",
+        "eposta": "",
+        "plaka": "35 KP 1881",
+        "marka": "Fiat",
+        "model": "Doblo",
+        "seri_no": "ZFA26300006123411",
+        "km": 201000,
+        "sikayet": "Motordan garip bir ses geliyor.",
+        "durum": "ariza_tespiti",
+        "teknisyen_id": "u3",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-14 11:10:00",
+        "guncelleme_tarihi": "2026-12-14 12:40:00",
+        "parcalar": [],
+        "iscilik": [],
+        "gecmis": [
+            {
+                "tarih": "2026-12-14 11:10:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-14 12:40:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            }
+        ]
+    },
+    {
+        "id": "k15",
+        "kayit_no": "SRV-2026-0015",
+        "takip_kodu": "TS-S3MZGV",
+        "musteri_adi": "Lale Tunç",
+        "telefon": "05473334422",
+        "eposta": "",
+        "plaka": "35 LT 202",
+        "marka": "BMW",
+        "model": "320i",
+        "seri_no": "WBA8E1105KA123412",
+        "km": 69000,
+        "sikayet": "Silecek ve polen filtresi değişimi.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-03 11:20:00",
+        "guncelleme_tarihi": "2026-12-03 20:20:00",
+        "parcalar": [
+            {
+                "id": "k15p0",
+                "parca_id": "p9",
+                "ad": "Silecek takımı",
+                "adet": 1,
+                "birim_fiyat": 480,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-03 12:50:00"
+            },
+            {
+                "id": "k15p1",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-03 12:50:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k15i0",
+                "aciklama": "Filtre ve silecek değişimi",
+                "saat": 0.5,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-12-03 12:50:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-03 11:20:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-03 12:50:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-03 14:20:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-03 15:50:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-03 17:20:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-12-03 18:50:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-12-03 20:20:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k16",
+        "kayit_no": "SRV-2026-0016",
+        "takip_kodu": "TS-UKDASW",
+        "musteri_adi": "Mert Aslan",
+        "telefon": "05384445533",
+        "eposta": "",
+        "plaka": "35 MA 999",
+        "marka": "Mercedes",
+        "model": "C200",
+        "seri_no": "WDD2050421F123413",
+        "km": 115000,
+        "sikayet": "Hava filtresi ve yağ değişimi.",
+        "durum": "kayit_acildi",
+        "teknisyen_id": null,
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-15 11:30:00",
+        "guncelleme_tarihi": "2026-12-15 11:30:00",
+        "parcalar": [],
+        "iscilik": [],
+        "gecmis": [
+            {
+                "tarih": "2026-12-15 11:30:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            }
+        ]
+    },
+    {
+        "id": "k17",
+        "kayit_no": "SRV-2026-0017",
+        "takip_kodu": "TS-2URVYU",
+        "musteri_adi": "Nur Yavuz",
+        "telefon": "05065556644",
+        "eposta": "",
+        "plaka": "45 NY 45",
+        "marka": "Citroen",
+        "model": "C3",
+        "seri_no": "VF7SXHMZ6GT123414",
+        "km": 47000,
+        "sikayet": "Gösterge panelinde akü uyarı ışığı yanıyor.",
+        "durum": "test",
+        "teknisyen_id": "u9",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-12-13 11:40:00",
+        "guncelleme_tarihi": "2026-12-13 17:40:00",
+        "parcalar": [
+            {
+                "id": "k17p0",
+                "parca_id": "p8",
+                "ad": "Akü 72Ah",
+                "adet": 1,
+                "birim_fiyat": 3900,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-13 13:10:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k17i0",
+                "aciklama": "Akü ve şarj sistemi kontrolü",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-12-13 13:10:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-12-13 11:40:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-12-13 13:10:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-12-13 14:40:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-12-13 16:10:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-12-13 17:40:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            }
+        ]
+    },
+    {
+        "id": "k101",
+        "kayit_no": "SRV-2026-0101",
+        "takip_kodu": "TS-AP6KZM",
+        "musteri_adi": "Volkan Yazıcı",
+        "telefon": "05318940027",
+        "eposta": "",
+        "plaka": "35 IC 865",
+        "marka": "Hyundai",
+        "model": "i20",
+        "seri_no": "38B3EFF8BAF566274",
+        "km": 66000,
+        "sikayet": "Triger değişim zamanı.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-07-04 09:00:00",
+        "guncelleme_tarihi": "2026-07-04 18:00:00",
+        "parcalar": [
+            {
+                "id": "k101p0",
+                "parca_id": "p7",
+                "ad": "Triger seti",
+                "adet": 1,
+                "birim_fiyat": 6200,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-07-04 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k101i0",
+                "aciklama": "Triger seti değişimi",
+                "saat": 3,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-07-04 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-07-04 09:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-07-04 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-07-04 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-07-04 13:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-07-04 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-07-04 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-07-04 18:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k102",
+        "kayit_no": "SRV-2026-0102",
+        "takip_kodu": "TS-45MH6W",
+        "musteri_adi": "Rıza Kılıç",
+        "telefon": "05556956730",
+        "eposta": "",
+        "plaka": "35 FH 735",
+        "marka": "Fiat",
+        "model": "Egea",
+        "seri_no": "EC8956637A99787BD",
+        "km": 32000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-07-11 09:00:00",
+        "guncelleme_tarihi": "2026-07-11 18:00:00",
+        "parcalar": [
+            {
+                "id": "k102p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-11 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k102i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-11 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-07-11 09:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-07-11 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-07-11 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-07-11 13:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-07-11 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-07-11 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-07-11 18:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k103",
+        "kayit_no": "SRV-2026-0103",
+        "takip_kodu": "TS-7AKLVX",
+        "musteri_adi": "Volkan Yazıcı",
+        "telefon": "05356020247",
+        "eposta": "",
+        "plaka": "35 QN 950",
+        "marka": "Dacia",
+        "model": "Sandero",
+        "seri_no": "6974CE5AC660610B4",
+        "km": 188000,
+        "sikayet": "Triger değişim zamanı.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-07-16 09:00:00",
+        "guncelleme_tarihi": "2026-07-16 18:00:00",
+        "parcalar": [
+            {
+                "id": "k103p0",
+                "parca_id": "p7",
+                "ad": "Triger seti",
+                "adet": 1,
+                "birim_fiyat": 6200,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-07-16 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k103i0",
+                "aciklama": "Triger seti değişimi",
+                "saat": 3,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-07-16 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-07-16 09:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-07-16 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-07-16 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-07-16 13:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-07-16 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-07-16 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-07-16 18:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k104",
+        "kayit_no": "SRV-2026-0104",
+        "takip_kodu": "TS-38UVA8",
+        "musteri_adi": "Tolga Bilgin",
+        "telefon": "05475594342",
+        "eposta": "",
+        "plaka": "35 KD 893",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "C9E1074F5B3F9FC8E",
+        "km": 57000,
+        "sikayet": "Triger değişim zamanı.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-07-09 09:00:00",
+        "guncelleme_tarihi": "2026-07-09 18:00:00",
+        "parcalar": [
+            {
+                "id": "k104p0",
+                "parca_id": "p7",
+                "ad": "Triger seti",
+                "adet": 1,
+                "birim_fiyat": 6200,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-09 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k104i0",
+                "aciklama": "Triger seti değişimi",
+                "saat": 3,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-09 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-07-09 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-07-09 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-07-09 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-07-09 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-07-09 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-07-09 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-07-09 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k105",
+        "kayit_no": "SRV-2026-0105",
+        "takip_kodu": "TS-RAFYN5",
+        "musteri_adi": "İlker Aydın",
+        "telefon": "05415975006",
+        "eposta": "",
+        "plaka": "35 EY 763",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "65B9EEA6E1CC6BB9F",
+        "km": 115000,
+        "sikayet": "Frenlerden ses geliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-07-06 09:00:00",
+        "guncelleme_tarihi": "2026-07-06 18:00:00",
+        "parcalar": [
+            {
+                "id": "k105p0",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-06 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k105i0",
+                "aciklama": "Balata değişimi",
+                "saat": 1.5,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-07-06 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-07-06 09:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-07-06 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-07-06 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-07-06 13:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-07-06 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-07-06 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-07-06 18:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k106",
+        "kayit_no": "SRV-2026-0106",
+        "takip_kodu": "TS-8YZYV2",
+        "musteri_adi": "Volkan Yazıcı",
+        "telefon": "05433221742",
+        "eposta": "",
+        "plaka": "35 UR 927",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "seri_no": "F0935E4CD5920AA6C",
+        "km": 215000,
+        "sikayet": "Araç sabahları zor çalışıyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u7",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-08-25 09:00:00",
+        "guncelleme_tarihi": "2026-08-25 18:00:00",
+        "parcalar": [
+            {
+                "id": "k106p0",
+                "parca_id": "p8",
+                "ad": "Akü 72Ah",
+                "adet": 1,
+                "birim_fiyat": 3900,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-08-25 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k106i0",
+                "aciklama": "Akü değişimi",
+                "saat": 0.5,
+                "ucret": 750,
+                "ekleyen": "Burak Yıldırım",
+                "tarih": "2026-08-25 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-08-25 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-08-25 10:30:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-08-25 12:00:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-08-25 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-08-25 15:00:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-08-25 16:30:00",
+                "kullanici_id": "u7",
+                "kullanici": "Burak Yıldırım",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-08-25 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k107",
+        "kayit_no": "SRV-2026-0107",
+        "takip_kodu": "TS-HUENK7",
+        "musteri_adi": "Fatma Arslan",
+        "telefon": "05503128105",
+        "eposta": "",
+        "plaka": "35 ST 961",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "seri_no": "A97DA629B098B75C2",
+        "km": 106000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u3",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-08-02 09:00:00",
+        "guncelleme_tarihi": "2026-08-02 18:00:00",
+        "parcalar": [
+            {
+                "id": "k107p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-08-02 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k107i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-08-02 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-08-02 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-08-02 10:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-08-02 12:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-08-02 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-08-02 15:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-08-02 16:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-08-02 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k108",
+        "kayit_no": "SRV-2026-0108",
+        "takip_kodu": "TS-CBX86R",
+        "musteri_adi": "Hande Koç",
+        "telefon": "05492626168",
+        "eposta": "",
+        "plaka": "35 DV 305",
+        "marka": "Volkswagen",
+        "model": "Golf",
+        "seri_no": "A3C65C2974270FD09",
+        "km": 134000,
+        "sikayet": "Fren pedalı titriyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-08-05 09:00:00",
+        "guncelleme_tarihi": "2026-08-05 18:00:00",
+        "parcalar": [
+            {
+                "id": "k108p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-08-05 10:30:00"
+            },
+            {
+                "id": "k108p1",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-08-05 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k108i0",
+                "aciklama": "Disk ve balata değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-08-05 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-08-05 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-08-05 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-08-05 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-08-05 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-08-05 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-08-05 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-08-05 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k109",
+        "kayit_no": "SRV-2026-0109",
+        "takip_kodu": "TS-X64XD7",
+        "musteri_adi": "Yasemin Tuna",
+        "telefon": "05321348372",
+        "eposta": "",
+        "plaka": "35 DO 613",
+        "marka": "Peugeot",
+        "model": "3008",
+        "seri_no": "2723D092B63885E0D",
+        "km": 38000,
+        "sikayet": "Motor tekliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-08-21 09:00:00",
+        "guncelleme_tarihi": "2026-08-21 18:00:00",
+        "parcalar": [
+            {
+                "id": "k109p0",
+                "parca_id": "p10",
+                "ad": "Buji takımı (4 adet)",
+                "adet": 1,
+                "birim_fiyat": 960,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-08-21 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k109i0",
+                "aciklama": "Buji değişimi ve ateşleme kontrolü",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-08-21 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-08-21 09:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-08-21 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-08-21 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-08-21 13:30:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-08-21 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-08-21 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-08-21 18:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k110",
+        "kayit_no": "SRV-2026-0110",
+        "takip_kodu": "TS-7TBP46",
+        "musteri_adi": "Ufuk Ekinci",
+        "telefon": "05542704982",
+        "eposta": "",
+        "plaka": "35 ST 930",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "5F93F983524DEF3DC",
+        "km": 22000,
+        "sikayet": "Fren pedalı titriyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u9",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-13 09:00:00",
+        "guncelleme_tarihi": "2026-09-13 18:00:00",
+        "parcalar": [
+            {
+                "id": "k110p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-09-13 10:30:00"
+            },
+            {
+                "id": "k110p1",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-09-13 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k110i0",
+                "aciklama": "Disk ve balata değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-09-13 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-13 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-13 10:30:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-13 12:00:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-13 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-09-13 15:00:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-09-13 16:30:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-09-13 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k111",
+        "kayit_no": "SRV-2026-0111",
+        "takip_kodu": "TS-LK5QYU",
+        "musteri_adi": "Zafer Akın",
+        "telefon": "05531543664",
+        "eposta": "",
+        "plaka": "35 NA 832",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "698D51A19D8A121CE",
+        "km": 24000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-03 09:00:00",
+        "guncelleme_tarihi": "2026-09-03 18:00:00",
+        "parcalar": [
+            {
+                "id": "k111p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-09-03 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k111i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-09-03 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-03 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-03 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-03 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-03 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-09-03 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-09-03 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-09-03 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k112",
+        "kayit_no": "SRV-2026-0112",
+        "takip_kodu": "TS-G8PXYT",
+        "musteri_adi": "Yasemin Tuna",
+        "telefon": "05489813506",
+        "eposta": "",
+        "plaka": "35 ZE 895",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "7F6FFAA6BB0B40801",
+        "km": 124000,
+        "sikayet": "Fren pedalı titriyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-07 09:00:00",
+        "guncelleme_tarihi": "2026-09-07 18:00:00",
+        "parcalar": [
+            {
+                "id": "k112p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-09-07 10:30:00"
+            },
+            {
+                "id": "k112p1",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-09-07 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k112i0",
+                "aciklama": "Disk ve balata değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-09-07 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-07 09:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-07 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-07 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-07 13:30:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-09-07 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-09-07 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-09-07 18:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k113",
+        "kayit_no": "SRV-2026-0113",
+        "takip_kodu": "TS-C4SWSY",
+        "musteri_adi": "Ufuk Ekinci",
+        "telefon": "05397591150",
+        "eposta": "",
+        "plaka": "35 GV 750",
+        "marka": "Opel",
+        "model": "Corsa",
+        "seri_no": "73278A4A86960EEB5",
+        "km": 153000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u9",
+        "olusturan_id": "u11",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-16 09:00:00",
+        "guncelleme_tarihi": "2026-09-16 18:00:00",
+        "parcalar": [
+            {
+                "id": "k113p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-09-16 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k113i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Serkan Avcı",
+                "tarih": "2026-09-16 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-16 09:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-16 10:30:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-16 12:00:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-16 13:30:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-09-16 15:00:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-09-16 16:30:00",
+                "kullanici_id": "u9",
+                "kullanici": "Serkan Avcı",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-09-16 18:00:00",
+                "kullanici_id": "u11",
+                "kullanici": "Zeynep Aydın",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k114",
+        "kayit_no": "SRV-2026-0114",
+        "takip_kodu": "TS-778RKU",
+        "musteri_adi": "Kemal Polat",
+        "telefon": "05463256929",
+        "eposta": "",
+        "plaka": "35 RB 725",
+        "marka": "Dacia",
+        "model": "Sandero",
+        "seri_no": "5FD0B37CD7DBBB00F",
+        "km": 27000,
+        "sikayet": "Fren pedalı titriyor.",
+        "durum": "iptal",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-06 09:00:00",
+        "guncelleme_tarihi": "2026-09-06 13:30:00",
+        "parcalar": [
+            {
+                "id": "k114p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-09-06 10:30:00"
+            },
+            {
+                "id": "k114p1",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-09-06 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k114i0",
+                "aciklama": "Disk ve balata değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-09-06 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-06 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-06 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-06 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-06 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "iptal",
+                "not": "Müşteri maliyeti onaylamadı."
+            }
+        ]
+    },
+    {
+        "id": "k115",
+        "kayit_no": "SRV-2026-0115",
+        "takip_kodu": "TS-UCKV8M",
+        "musteri_adi": "Kemal Polat",
+        "telefon": "05327956816",
+        "eposta": "",
+        "plaka": "35 AY 599",
+        "marka": "Renault",
+        "model": "Clio",
+        "seri_no": "2B44928AE11FB9384",
+        "km": 160000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u2",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-09-23 09:00:00",
+        "guncelleme_tarihi": "2026-09-23 18:00:00",
+        "parcalar": [
+            {
+                "id": "k115p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-09-23 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k115i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-09-23 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-09-23 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-09-23 10:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-09-23 12:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-09-23 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-09-23 15:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-09-23 16:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-09-23 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k116",
+        "kayit_no": "SRV-2026-0116",
+        "takip_kodu": "TS-37SZHU",
+        "musteri_adi": "Deniz Şahin",
+        "telefon": "05333379965",
+        "eposta": "",
+        "plaka": "35 ZJ 667",
+        "marka": "Volkswagen",
+        "model": "Golf",
+        "seri_no": "C45147DEE729311EF",
+        "km": 188000,
+        "sikayet": "Motor tekliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u3",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-10-19 09:00:00",
+        "guncelleme_tarihi": "2026-10-19 18:00:00",
+        "parcalar": [
+            {
+                "id": "k116p0",
+                "parca_id": "p10",
+                "ad": "Buji takımı (4 adet)",
+                "adet": 1,
+                "birim_fiyat": 960,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-10-19 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k116i0",
+                "aciklama": "Buji değişimi ve ateşleme kontrolü",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-10-19 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-10-19 09:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-10-19 10:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-10-19 12:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-10-19 13:30:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-10-19 15:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-10-19 16:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-10-19 18:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k117",
+        "kayit_no": "SRV-2026-0117",
+        "takip_kodu": "TS-QRRHKZ",
+        "musteri_adi": "Murat Güneş",
+        "telefon": "05444648887",
+        "eposta": "",
+        "plaka": "35 LX 221",
+        "marka": "Honda",
+        "model": "Civic",
+        "seri_no": "EB160DE1DE89D9058",
+        "km": 113000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u13",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-10-17 09:00:00",
+        "guncelleme_tarihi": "2026-10-17 18:00:00",
+        "parcalar": [
+            {
+                "id": "k117p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-10-17 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k117i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-10-17 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-10-17 09:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-10-17 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-10-17 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-10-17 13:30:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-10-17 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-10-17 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-10-17 18:00:00",
+                "kullanici_id": "u13",
+                "kullanici": "Can Erdem",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k118",
+        "kayit_no": "SRV-2026-0118",
+        "takip_kodu": "TS-SNESGZ",
+        "musteri_adi": "Rıza Kılıç",
+        "telefon": "05511196407",
+        "eposta": "",
+        "plaka": "35 OO 577",
+        "marka": "Toyota",
+        "model": "Corolla",
+        "seri_no": "5EF059938BA799AAA",
+        "km": 76000,
+        "sikayet": "Triger değişim zamanı.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u2",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-10-17 09:00:00",
+        "guncelleme_tarihi": "2026-10-17 18:00:00",
+        "parcalar": [
+            {
+                "id": "k118p0",
+                "parca_id": "p7",
+                "ad": "Triger seti",
+                "adet": 1,
+                "birim_fiyat": 6200,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-10-17 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k118i0",
+                "aciklama": "Triger seti değişimi",
+                "saat": 3,
+                "ucret": 750,
+                "ekleyen": "Ahmet Usta",
+                "tarih": "2026-10-17 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-10-17 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-10-17 10:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-10-17 12:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-10-17 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-10-17 15:00:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-10-17 16:30:00",
+                "kullanici_id": "u2",
+                "kullanici": "Ahmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-10-17 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k119",
+        "kayit_no": "SRV-2026-0119",
+        "takip_kodu": "TS-8FKDRT",
+        "musteri_adi": "Ufuk Ekinci",
+        "telefon": "05525282278",
+        "eposta": "",
+        "plaka": "35 MI 855",
+        "marka": "Honda",
+        "model": "Civic",
+        "seri_no": "07E1CD7DCA89A1678",
+        "km": 50000,
+        "sikayet": "Klima iyi soğutmuyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u8",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-10-06 09:00:00",
+        "guncelleme_tarihi": "2026-10-06 18:00:00",
+        "parcalar": [
+            {
+                "id": "k119p0",
+                "parca_id": "p4",
+                "ad": "Polen filtresi",
+                "adet": 1,
+                "birim_fiyat": 300,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-10-06 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k119i0",
+                "aciklama": "Klima bakımı",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Oğuz Tan",
+                "tarih": "2026-10-06 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-10-06 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-10-06 10:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-10-06 12:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-10-06 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-10-06 15:00:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-10-06 16:30:00",
+                "kullanici_id": "u8",
+                "kullanici": "Oğuz Tan",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-10-06 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k120",
+        "kayit_no": "SRV-2026-0120",
+        "takip_kodu": "TS-JAU7HK",
+        "musteri_adi": "Kemal Polat",
+        "telefon": "05544745187",
+        "eposta": "",
+        "plaka": "35 OV 564",
+        "marka": "Ford",
+        "model": "Focus",
+        "seri_no": "DA4FB5C6E93E74D3D",
+        "km": 41000,
+        "sikayet": "Fren pedalı titriyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-11-11 09:00:00",
+        "guncelleme_tarihi": "2026-11-11 18:00:00",
+        "parcalar": [
+            {
+                "id": "k120p0",
+                "parca_id": "p6",
+                "ad": "Ön fren diski",
+                "adet": 2,
+                "birim_fiyat": 2100,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-11 10:30:00"
+            },
+            {
+                "id": "k120p1",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-11 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k120i0",
+                "aciklama": "Disk ve balata değişimi",
+                "saat": 2,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-11 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-11-11 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-11-11 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-11-11 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-11-11 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-11-11 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-11-11 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-11-11 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k121",
+        "kayit_no": "SRV-2026-0121",
+        "takip_kodu": "TS-77KRGY",
+        "musteri_adi": "Yasemin Tuna",
+        "telefon": "05448674290",
+        "eposta": "",
+        "plaka": "35 GR 535",
+        "marka": "Fiat",
+        "model": "Egea",
+        "seri_no": "4C56FF4CE4AAF9573",
+        "km": 132000,
+        "sikayet": "Motor tekliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-11-13 09:00:00",
+        "guncelleme_tarihi": "2026-11-13 18:00:00",
+        "parcalar": [
+            {
+                "id": "k121p0",
+                "parca_id": "p10",
+                "ad": "Buji takımı (4 adet)",
+                "adet": 1,
+                "birim_fiyat": 960,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-13 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k121i0",
+                "aciklama": "Buji değişimi ve ateşleme kontrolü",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-13 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-11-13 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-11-13 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-11-13 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-11-13 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-11-13 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-11-13 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-11-13 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k122",
+        "kayit_no": "SRV-2026-0122",
+        "takip_kodu": "TS-FD5BS3",
+        "musteri_adi": "Gökhan Yıldız",
+        "telefon": "05546921999",
+        "eposta": "",
+        "plaka": "35 IW 557",
+        "marka": "Hyundai",
+        "model": "i20",
+        "seri_no": "A0A080F42E6F13B3A",
+        "km": 92000,
+        "sikayet": "Frenlerden ses geliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u3",
+        "olusturan_id": "u12",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-11-22 09:00:00",
+        "guncelleme_tarihi": "2026-11-22 18:00:00",
+        "parcalar": [
+            {
+                "id": "k122p0",
+                "parca_id": "p5",
+                "ad": "Ön fren balatası",
+                "adet": 1,
+                "birim_fiyat": 1850,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-11-22 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k122i0",
+                "aciklama": "Balata değişimi",
+                "saat": 1.5,
+                "ucret": 750,
+                "ekleyen": "Mehmet Usta",
+                "tarih": "2026-11-22 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-11-22 09:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-11-22 10:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-11-22 12:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-11-22 13:30:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-11-22 15:00:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-11-22 16:30:00",
+                "kullanici_id": "u3",
+                "kullanici": "Mehmet Usta",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-11-22 18:00:00",
+                "kullanici_id": "u12",
+                "kullanici": "Merve Koç",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    },
+    {
+        "id": "k123",
+        "kayit_no": "SRV-2026-0123",
+        "takip_kodu": "TS-SPZDLS",
+        "musteri_adi": "Yasemin Tuna",
+        "telefon": "05429575286",
+        "eposta": "",
+        "plaka": "35 FQ 891",
+        "marka": "Honda",
+        "model": "Civic",
+        "seri_no": "202CB962AC59075B9",
+        "km": 175000,
+        "sikayet": "Motor tekliyor.",
+        "durum": "teslim_edildi",
+        "teknisyen_id": "u6",
+        "olusturan_id": "u4",
+        "kdv_orani": 20,
+        "olusturma_tarihi": "2026-11-11 09:00:00",
+        "guncelleme_tarihi": "2026-11-11 18:00:00",
+        "parcalar": [
+            {
+                "id": "k123p0",
+                "parca_id": "p10",
+                "ad": "Buji takımı (4 adet)",
+                "adet": 1,
+                "birim_fiyat": 960,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-11 10:30:00"
+            }
+        ],
+        "iscilik": [
+            {
+                "id": "k123i0",
+                "aciklama": "Buji değişimi ve ateşleme kontrolü",
+                "saat": 1,
+                "ucret": 750,
+                "ekleyen": "Hasan Kurt",
+                "tarih": "2026-11-11 10:30:00"
+            }
+        ],
+        "gecmis": [
+            {
+                "tarih": "2026-11-11 09:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Kayıt açıldı",
+                "eski": null,
+                "yeni": "kayit_acildi",
+                "not": "Araç müşteriden teslim alındı."
+            },
+            {
+                "tarih": "2026-11-11 10:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "kayit_acildi",
+                "yeni": "ariza_tespiti",
+                "not": "Araç lifte alındı, sorun inceleniyor."
+            },
+            {
+                "tarih": "2026-11-11 12:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "ariza_tespiti",
+                "yeni": "onay_bekliyor",
+                "not": "Sorun bulundu, maliyet müşteriye gönderildi."
+            },
+            {
+                "tarih": "2026-11-11 13:30:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "onay_bekliyor",
+                "yeni": "onarimda",
+                "not": "Müşteri onay verdi, onarıma başlandı."
+            },
+            {
+                "tarih": "2026-11-11 15:00:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "onarimda",
+                "yeni": "test",
+                "not": "Onarım bitti, araç test ediliyor."
+            },
+            {
+                "tarih": "2026-11-11 16:30:00",
+                "kullanici_id": "u6",
+                "kullanici": "Hasan Kurt",
+                "rol": "teknisyen",
+                "islem": "Durum değişti",
+                "eski": "test",
+                "yeni": "hazir",
+                "not": "Test sorunsuz, araç hazır."
+            },
+            {
+                "tarih": "2026-11-11 18:00:00",
+                "kullanici_id": "u4",
+                "kullanici": "Elif Demir",
+                "rol": "personel",
+                "islem": "Durum değişti",
+                "eski": "hazir",
+                "yeni": "teslim_edildi",
+                "not": "Araç teslim edildi, ödeme alındı."
+            }
+        ]
+    }
+]
